@@ -1,0 +1,26 @@
+[package]
+name = "gobuster-rust"
+version = "0.1.0"
+edition = "2021"
+description = "HTTP directory/filename, DNS and virtual host fuzzer in Rust — inspired by gobuster"
+license = "MIT"
+repository = "https://github.com/fzsys-com/gobuster-rust"
+keywords = ["security", "web", "fuzzer", "gobuster", "pentest"]
+categories = ["command-line-utilities", "network", "web-programming"]
+
+[dependencies]
+clap = { version = "4", features = ["derive", "env"] }
+reqwest = { version = "0.12", features = ["rustls-tls", "gzip", "json"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+color-eyre = "0.6"
+regex = "1"
+futures = "0.3"
+rand = "0.8"
+url = "2"
+indicatif = "0.17"
+
+[dev-dependencies]
+wiremock = "0.6"
